@@ -1,0 +1,197 @@
+:root {
+  font-family: 'Poppins', sans-serif;
+  color: var(--text-dark);
+  background: var(--white);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100%;
+  background: radial-gradient(circle at top, rgba(245, 230, 232, 0.65), transparent 40%), var(--white);
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+.page-section {
+  padding: 5rem 0;
+}
+
+.eyebrow {
+  display: inline-block;
+  font-size: 0.85rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--taupe);
+  margin-bottom: 0.8rem;
+}
+
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2rem, 3vw, 3rem);
+  margin-bottom: 1rem;
+}
+
+.section-copy {
+  font-size: 1rem;
+  color: var(--text-soft);
+  max-width: 42rem;
+  margin: 0 auto;
+}
+
+.btn-primary {
+  background-color: var(--soft-gold);
+  border-color: var(--soft-gold);
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: #af8c56;
+  border-color: #af8c56;
+}
+
+.hero-section {
+  min-height: 85vh;
+  position: relative;
+  display: flex;
+  align-items: center;
+  background: linear-gradient(180deg, rgba(255,255,255,0.75), rgba(242,232,225,0.9)), url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 253, 251, 0.42);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: var(--max-content-width);
+}
+
+.hero-content h1 {
+  color: var(--text-dark);
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2.75rem, 5vw, 4.5rem);
+  line-height: 1.02;
+}
+
+.hero-copy {
+  color: var(--text-soft);
+  max-width: 45rem;
+  margin-bottom: 1.75rem;
+}
+
+.hero-actions .btn {
+  min-width: 170px;
+}
+
+.site-navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1030;
+  transition: background 0.35s ease, backdrop-filter 0.35s ease;
+  background: transparent;
+  padding: 1rem 0;
+}
+
+.site-navbar.sticky {
+  background: rgba(255, 253, 251, 0.95);
+  backdrop-filter: blur(16px);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.05);
+}
+
+.navbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 0.1rem;
+  font-family: 'Playfair Display', serif;
+  color: var(--text-dark);
+  text-decoration: none;
+}
+
+.brand strong {
+  font-size: 1.3rem;
+}
+
+.nav-menu {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.nav-link {
+  color: var(--text-dark);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: var(--soft-gold);
+}
+
+.nav-primary {
+  padding: 0.85rem 1.2rem;
+}
+
+.whatsapp-button {
+  position: fixed;
+  right: 1.5rem;
+  bottom: 1.5rem;
+  z-index: 1100;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.9rem 1rem;
+  background: var(--soft-gold);
+  color: var(--white);
+  border-radius: 999px;
+  text-decoration: none;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+}
+
+@media (max-width: 991px) {
+  .nav-menu {
+    position: fixed;
+    inset: 6rem 1.5rem auto auto;
+    flex-direction: column;
+    width: calc(100% - 3rem);
+    padding: 1.25rem;
+    background: var(--white);
+    border-radius: 1rem;
+    display: none;
+  }
+
+  .nav-menu.active {
+    display: flex;
+  }
+
+  .navbar-toggle {
+    background: transparent;
+    border: none;
+    color: var(--text-dark);
+  }
+}
